@@ -28,20 +28,20 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
 
 <table>
   <tr>
-    <td width="72" align="center" valign="top"><img src="assets/logos/asus.png" width="52" alt="ASUS"></td>
+    <td width="72" align="center" valign="top"><img src="assets/logos/asus.png?v=01bd75a3" width="52" alt="ASUS"></td>
     <td valign="top">
       <p><b>ASUS</b><br>
       <b>Retail Analyst & Admin</b> · Full-time<br>
       <i>Aug 2026 – Present · North Jakarta, Jakarta, Indonesia (On-site)</i></p>
-      <p><img src="assets/tools/css.png" width="28" height="28" alt="CSS" title="CSS"> <img src="assets/tools/dataiku.png" width="28" height="28" alt="Dataiku" title="Dataiku"> <img src="assets/tools/duckdb.png" width="28" height="28" alt="DuckDB" title="DuckDB"> <img src="assets/tools/excel.png" width="28" height="28" alt="Excel" title="Excel"> <img src="assets/tools/fastapi.png" width="28" height="28" alt="FastAPI" title="FastAPI"> <img src="assets/tools/html.png" width="28" height="28" alt="HTML" title="HTML"> <img src="assets/tools/javascript.png" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="assets/tools/jupyter.png" width="28" height="28" alt="Jupyter Notebook" title="Jupyter Notebook"> <img src="assets/tools/powerbi.png" width="28" height="28" alt="Power BI" title="Power BI"> <img src="assets/tools/python.png" width="28" height="28" alt="Python" title="Python"> <img src="assets/tools/vercel.png" width="28" height="28" alt="Vercel" title="Vercel"> <img src="assets/tools/vscode.png" width="28" height="28" alt="Visual Studio Code" title="Visual Studio Code"></p>
+      <p><img src="assets/tools/css.png?v=4d87ed20" width="28" height="28" alt="CSS" title="CSS"> <img src="assets/tools/dataiku.png?v=02592612" width="28" height="28" alt="Dataiku" title="Dataiku"> <img src="assets/tools/duckdb.png?v=d08ed236" width="28" height="28" alt="DuckDB" title="DuckDB"> <img src="assets/tools/excel.png?v=70ce4f85" width="28" height="28" alt="Excel" title="Excel"> <img src="assets/tools/fastapi.png?v=760b6af9" width="28" height="28" alt="FastAPI" title="FastAPI"> <img src="assets/tools/html.png?v=afe7a472" width="28" height="28" alt="HTML" title="HTML"> <img src="assets/tools/javascript.png?v=fc889bc1" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="assets/tools/jupyter.png?v=738fac13" width="28" height="28" alt="Jupyter Notebook" title="Jupyter Notebook"> <img src="assets/tools/powerbi.png?v=7b9e1d5d" width="28" height="28" alt="Power BI" title="Power BI"> <img src="assets/tools/python.png?v=b92849f3" width="28" height="28" alt="Python" title="Python"> <img src="assets/tools/vercel.png?v=9afb5f99" width="28" height="28" alt="Vercel" title="Vercel"> <img src="assets/tools/vscode.png?v=740211cf" width="28" height="28" alt="Visual Studio Code" title="Visual Studio Code"></p>
     </td>
   </tr>
   <tr>
-    <td width="72" align="center" valign="top"><img src="assets/logos/fifgroup.png" width="52" alt="FIFGROUP"></td>
+    <td width="72" align="center" valign="top"><img src="assets/logos/fifgroup.png?v=b9a6dd82" width="52" alt="FIFGROUP"></td>
     <td valign="top">
       <p><b>FIFGROUP</b><br>
       <i>Full-time · Aug 2024 – Aug 2026 · South Jakarta, Jakarta, Indonesia (On-site)</i></p>
-      <p><img src="assets/tools/dataiku.png" width="28" height="28" alt="Dataiku" title="Dataiku"> <img src="assets/tools/excel.png" width="28" height="28" alt="Excel" title="Excel"> <img src="assets/tools/jupyter.png" width="28" height="28" alt="Jupyter Notebook" title="Jupyter Notebook"> <img src="assets/tools/oracle.png" width="28" height="28" alt="Oracle Database" title="Oracle Database"> <img src="assets/tools/postgresql.png" width="28" height="28" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/tools/powerbi.png" width="28" height="28" alt="Power BI" title="Power BI"> <img src="assets/tools/python.png" width="28" height="28" alt="Python" title="Python"> <img src="assets/tools/streamlit.png" width="28" height="28" alt="Streamlit" title="Streamlit"> <img src="assets/tools/vscode.png" width="28" height="28" alt="Visual Studio Code" title="Visual Studio Code"></p>
+      <p><img src="assets/tools/dataiku.png?v=02592612" width="28" height="28" alt="Dataiku" title="Dataiku"> <img src="assets/tools/excel.png?v=70ce4f85" width="28" height="28" alt="Excel" title="Excel"> <img src="assets/tools/jupyter.png?v=738fac13" width="28" height="28" alt="Jupyter Notebook" title="Jupyter Notebook"> <img src="assets/tools/oracle.png?v=f167485d" width="28" height="28" alt="Oracle Database" title="Oracle Database"> <img src="assets/tools/postgresql.png?v=05e0541e" width="28" height="28" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/tools/powerbi.png?v=7b9e1d5d" width="28" height="28" alt="Power BI" title="Power BI"> <img src="assets/tools/python.png?v=b92849f3" width="28" height="28" alt="Python" title="Python"> <img src="assets/tools/streamlit.png?v=aa317f35" width="28" height="28" alt="Streamlit" title="Streamlit"> <img src="assets/tools/vscode.png?v=740211cf" width="28" height="28" alt="Visual Studio Code" title="Visual Studio Code"></p>
       <p><b>CRM Data Mining Officer</b><br>
       <i>Jun 2025 – Aug 2026</i></p>
       <ul>
@@ -76,12 +76,12 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
     </td>
   </tr>
   <tr>
-    <td width="72" align="center" valign="top"><img src="assets/logos/vidio.png" width="52" alt="Vidio"></td>
+    <td width="72" align="center" valign="top"><img src="assets/logos/vidio.png?v=3f93bf17" width="52" alt="Vidio"></td>
     <td valign="top">
       <p><b>Vidio</b><br>
       <b>Data Team Intern</b> · Internship<br>
       <i>Feb 2023 – Jun 2023 · Central Jakarta, Jakarta, Indonesia (Hybrid)</i></p>
-      <p><img src="assets/tools/airflow.png" width="28" height="28" alt="Apache Airflow" title="Apache Airflow"> <img src="assets/tools/googlesheets.png" width="28" height="28" alt="Google Sheets" title="Google Sheets"> <img src="assets/tools/jenkins.png" width="28" height="28" alt="Jenkins" title="Jenkins"> <img src="assets/tools/jupyter.png" width="28" height="28" alt="Jupyter Notebook" title="Jupyter Notebook"> <img src="assets/tools/metabase.png" width="28" height="28" alt="Metabase" title="Metabase"> <img src="assets/tools/python.png" width="28" height="28" alt="Python" title="Python"> <img src="assets/tools/trino.png" width="28" height="28" alt="Trino" title="Trino"> <img src="assets/tools/vscode.png" width="28" height="28" alt="Visual Studio Code" title="Visual Studio Code"></p>
+      <p><img src="assets/tools/airflow.png?v=f5f2ffa9" width="28" height="28" alt="Apache Airflow" title="Apache Airflow"> <img src="assets/tools/googlesheets.png?v=515de4e1" width="28" height="28" alt="Google Sheets" title="Google Sheets"> <img src="assets/tools/jenkins.png?v=6025edab" width="28" height="28" alt="Jenkins" title="Jenkins"> <img src="assets/tools/jupyter.png?v=738fac13" width="28" height="28" alt="Jupyter Notebook" title="Jupyter Notebook"> <img src="assets/tools/metabase.png?v=e2c242f1" width="28" height="28" alt="Metabase" title="Metabase"> <img src="assets/tools/python.png?v=b92849f3" width="28" height="28" alt="Python" title="Python"> <img src="assets/tools/trino.png?v=d11982c1" width="28" height="28" alt="Trino" title="Trino"> <img src="assets/tools/vscode.png?v=740211cf" width="28" height="28" alt="Visual Studio Code" title="Visual Studio Code"></p>
       <ul>
         <li>Worked within the Content Discovery team.</li>
         <li>Assisted my mentor with several major projects:
@@ -99,7 +99,7 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
     </td>
   </tr>
   <tr>
-    <td width="72" align="center" valign="top"><img src="assets/logos/bea_cukai.png" width="52" alt="Direktorat Jenderal Bea dan Cukai"></td>
+    <td width="72" align="center" valign="top"><img src="assets/logos/bea_cukai.png?v=f11a6f0a" width="52" alt="Direktorat Jenderal Bea dan Cukai"></td>
     <td valign="top">
       <p><b>Direktorat Jenderal Bea dan Cukai</b><br>
       <b>Direktorat Fasilitas Kepabeanan Intern</b> · Internship<br>
@@ -122,7 +122,7 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
 
 <table>
   <tr>
-    <td width="72" align="center" valign="top"><img src="assets/logos/undip.png" width="52" alt="Diponegoro University"></td>
+    <td width="72" align="center" valign="top"><img src="assets/logos/undip.png?v=d75b3cd1" width="52" alt="Diponegoro University"></td>
     <td valign="top">
       <p><b>Diponegoro University</b><br>
       <b>Bachelor's degree, Statistics</b><br>
@@ -151,7 +151,7 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
     </td>
   </tr>
   <tr>
-    <td width="72" align="center" valign="top"><img src="assets/logos/dicoding.png" width="52" alt="Dicoding Academy"></td>
+    <td width="72" align="center" valign="top"><img src="assets/logos/dicoding.png?v=6885858c" width="52" alt="Dicoding Academy"></td>
     <td valign="top">
       <p><b>Dicoding Academy</b><br>
       <b>Data Analytics</b><br>
