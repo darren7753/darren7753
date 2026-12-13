@@ -41,6 +41,7 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
     <td valign="top">
       <p><b>FIFGROUP</b><br>
       <i>Full-time · Aug 2024 – Aug 2026 · South Jakarta, Jakarta, Indonesia (On-site)</i></p>
+      <p><img src="assets/tools/dataiku.png" width="28" height="28" alt="Dataiku" title="Dataiku"> <img src="assets/tools/excel.png" width="28" height="28" alt="Excel" title="Excel"> <img src="assets/tools/oracle.png" width="28" height="28" alt="Oracle Database" title="Oracle Database"> <img src="assets/tools/postgresql.png" width="28" height="28" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/tools/powerbi.png" width="28" height="28" alt="Power BI" title="Power BI"> <img src="assets/tools/python.png" width="28" height="28" alt="Python" title="Python"> <img src="assets/tools/streamlit.png" width="28" height="28" alt="Streamlit" title="Streamlit"> <img src="assets/tools/vscode.png" width="28" height="28" alt="Visual Studio Code" title="Visual Studio Code"></p>
       <p><b>CRM Data Mining Officer</b><br>
       <i>Jun 2025 – Aug 2026</i></p>
       <ul>
