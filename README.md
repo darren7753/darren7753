@@ -33,6 +33,7 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
       <p><b>ASUS</b><br>
       <b>Retail Analyst & Admin</b> · Full-time<br>
       <i>Aug 2026 – Present · North Jakarta, Jakarta, Indonesia (On-site)</i></p>
+      <p><img src="assets/tools/css.png" width="28" height="28" alt="CSS" title="CSS"> <img src="assets/tools/dataiku.png" width="28" height="28" alt="Dataiku" title="Dataiku"> <img src="assets/tools/duckdb.png" width="28" height="28" alt="DuckDB" title="DuckDB"> <img src="assets/tools/excel.png" width="28" height="28" alt="Excel" title="Excel"> <img src="assets/tools/fastapi.png" width="28" height="28" alt="FastAPI" title="FastAPI"> <img src="assets/tools/html.png" width="28" height="28" alt="HTML" title="HTML"> <img src="assets/tools/javascript.png" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="assets/tools/powerbi.png" width="28" height="28" alt="Power BI" title="Power BI"> <img src="assets/tools/python.png" width="28" height="28" alt="Python" title="Python"> <img src="assets/tools/vercel.png" width="28" height="28" alt="Vercel" title="Vercel"> <img src="assets/tools/vscode.png" width="28" height="28" alt="Visual Studio Code" title="Visual Studio Code"></p>
     </td>
   </tr>
   <tr>
