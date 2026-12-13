@@ -104,6 +104,7 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
       <p><b>Direktorat Jenderal Bea dan Cukai</b><br>
       <b>Direktorat Fasilitas Kepabeanan Intern</b> · Internship<br>
       <i>Dec 2022 – Jan 2023 · East Jakarta, Jakarta, Indonesia (Hybrid)</i></p>
+      <p><img src="assets/tools/googledatastudio.png?v=aa35740b" width="28" height="28" alt="Google Data Studio" title="Google Data Studio"> <img src="assets/tools/jupyter.png?v=738fac13" width="28" height="28" alt="Jupyter Notebook" title="Jupyter Notebook"> <img src="assets/tools/python.png?v=b92849f3" width="28" height="28" alt="Python" title="Python"> <img src="assets/tools/vscode.png?v=740211cf" width="28" height="28" alt="Visual Studio Code" title="Visual Studio Code"></p>
       <ul>
         <li>Worked in the FKK (Fasilitas Khusus Kawasan) division, focusing on Indonesia's FTZ (Free Trade Zone) regions: Sabang, Batam, Bintan, and Karimun.</li>
         <li>Assisted with two major projects involving comprehensive data analysis of:
