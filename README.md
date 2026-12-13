@@ -1,7 +1,7 @@
 <a href="https://www.linkedin.com/in/mathewdarren">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v2-dark.svg">
-    <img alt="Mathew Darren Kusuma — Analytics Engineer · Data Analyst. Turning messy data into a single source of truth." src="assets/banner-v2-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v3-dark.svg">
+    <img alt="Mathew Darren Kusuma — Analytics Engineer · Data Analyst. Turning messy data into a single source of truth." src="assets/banner-v3-light.svg" width="100%">
   </picture>
 </a>
 
@@ -163,6 +163,6 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
   </tr>
 </table>
 
----
+<br>
 
 <p align="center"><i>Have messy data and three definitions of the same metric? <a href="https://www.linkedin.com/in/mathewdarren">Let's talk.</a></i></p>

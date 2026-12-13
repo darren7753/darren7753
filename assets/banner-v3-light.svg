@@ -9,10 +9,11 @@
   @media (prefers-reduced-motion: reduce) { .flow, .chip, .glow { animation: none; } .packet { display: none; } }
 </style>
 <rect x="1" y="1" width="1198" height="318" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="64" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="2" fill="#0f766e" font-weight="600">ANALYTICS ENGINEER · DATA ANALYST</text>
-<text x="62" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#1f2328">Mathew Darren Kusuma</text>
-<text x="64" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#59636e">Turning messy data into a single source of truth.</text>
-<text x="64" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Jakarta, Indonesia</text>
+<text x="64" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="2.5" fill="#0f766e" font-weight="600">ANALYTICS ENGINEER · DATA ANALYST</text>
+<text x="62" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" letter-spacing="-0.5" font-weight="700" fill="#1f2328">Mathew Darren Kusuma</text>
+<text x="64" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#59636e">Turning messy data into a single source of truth.</text>
+<text x="64" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">Jakarta, Indonesia</text>
+<g transform="translate(-16 0)">
 <path class="flow" d="M740 78 C 772 78, 772 160, 800 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
 <path class="flow" d="M740 132 C 772 132, 772 160, 800 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
 <path class="flow" d="M740 186 C 772 186, 772 160, 800 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
@@ -38,4 +39,5 @@
 <rect x="1008" y="138" width="152" height="44" rx="8" fill="#0f766e"/>
 <text x="1084" y="165" text-anchor="middle" textLength="112" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ffffff">customer_id</text>
 <text x="1084" y="126" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">one definition</text>
+</g>
 </svg>
