@@ -1,13 +1,13 @@
 <a href="https://www.linkedin.com/in/mathewdarren">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Mathew Darren Kusuma — Analytics Engineer · Data Analyst. Turning messy data into a single source of truth." src="assets/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img alt="Mathew Darren Kusuma — Analytics Engineer · Data Analyst. Turning messy data into a single source of truth." src="assets/header-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mathewdarren"><img src="https://img.shields.io/badge/LinkedIn-mathewdarren-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:matthewdarren7753@gmail.com"><img src="https://img.shields.io/badge/Email-matthewdarren7753%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:mathew.darren.kusuma@gmail.com"><img src="https://img.shields.io/badge/Email-mathew.darren.kusuma%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Based_in-Jakarta%2C_Indonesia-0f766e?style=flat-square" alt="Based in Jakarta, Indonesia">
 </p>
 
