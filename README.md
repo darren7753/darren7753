@@ -1,7 +1,7 @@
 <a href="https://www.linkedin.com/in/mathewdarren">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Mathew Darren Kusuma — Analytics Engineer · Data Analyst. Turning messy data into a single source of truth." src="assets/header-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v2-dark.svg">
+    <img alt="Mathew Darren Kusuma — Analytics Engineer · Data Analyst. Turning messy data into a single source of truth." src="assets/banner-v2-light.svg" width="100%">
   </picture>
 </a>
 
