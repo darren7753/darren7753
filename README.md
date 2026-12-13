@@ -6,8 +6,8 @@
 </a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mathewdarren"><img src="https://img.shields.io/badge/LinkedIn-mathewdarren-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mathew.darren.kusuma@gmail.com"><img src="https://img.shields.io/badge/Email-mathew.darren.kusuma%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/mathewdarren"><img src="https://img.shields.io/badge/LinkedIn-mathewdarren-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:mathew.darren.kusuma@gmail.com"><img src="https://img.shields.io/badge/Email-mathew.darren.kusuma%40gmail.com-EA4335?style=flat-square" alt="Email"></a>
   <img src="https://img.shields.io/badge/Based_in-Jakarta%2C_Indonesia-0f766e?style=flat-square" alt="Based in Jakarta, Indonesia">
 </p>
 
@@ -162,17 +162,6 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
     </td>
   </tr>
 </table>
-
-## Toolbox
-
-**Model & transform**<br>
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
-
-**Build & ship**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
-
-**Analyze & present**<br>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"> <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R">
 
 ---
 

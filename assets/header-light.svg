@@ -5,24 +5,24 @@
 <text x="64" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#59636e">Turning messy data into</text>
 <text x="64" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#59636e">a single source of truth.</text>
 <text x="64" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Jakarta, Indonesia</text>
-<path d="M780 78 C 830 78, 830 160, 872 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path d="M780 132 C 830 132, 830 160, 872 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path d="M780 186 C 830 186, 830 160, 872 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path d="M780 240 C 830 240, 830 160, 872 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
-<g transform="rotate(-3 710 78)"><rect x="640" y="63" width="140" height="30" rx="6" fill="#ffffff" stroke="#afb8c1" stroke-dasharray="3 3"/><text x="710" y="83" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#59636e">cust_id</text></g>
-<g transform="rotate(2 710 132)"><rect x="640" y="117" width="140" height="30" rx="6" fill="#ffffff" stroke="#afb8c1" stroke-dasharray="3 3"/><text x="710" y="137" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#59636e">CustomerID</text></g>
-<g transform="rotate(-1.5 710 186)"><rect x="640" y="171" width="140" height="30" rx="6" fill="#ffffff" stroke="#afb8c1" stroke-dasharray="3 3"/><text x="710" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#59636e">id_pelanggan</text></g>
-<g transform="rotate(2.5 710 240)"><rect x="640" y="225" width="140" height="30" rx="6" fill="#ffffff" stroke="#afb8c1" stroke-dasharray="3 3"/><text x="710" y="245" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#59636e">customer no.</text></g>
-<text x="710" y="44" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">same field, four names</text>
-<line x1="872" y1="160" x2="968" y2="160" stroke="#0f766e" stroke-width="2.5"/>
-<circle cx="880" cy="160" r="6" fill="#f6f8fa" stroke="#0f766e" stroke-width="2.5"/>
-<text x="880" y="190" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">staging</text>
-<circle cx="924" cy="160" r="6" fill="#f6f8fa" stroke="#0f766e" stroke-width="2.5"/>
-<text x="924" y="190" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">int</text>
-<circle cx="968" cy="160" r="6" fill="#f6f8fa" stroke="#0f766e" stroke-width="2.5"/>
-<text x="968" y="190" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">marts</text>
-<path d="M980 160 H1002 M995 154 L1003 160 L995 166" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="1012" y="138" width="140" height="44" rx="8" fill="#0f766e"/>
-<text x="1082" y="165" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ffffff">customer_id</text>
+<path d="M740 78 C 785 78, 785 160, 820 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M740 132 C 785 132, 785 160, 820 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M740 186 C 785 186, 785 160, 820 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M740 240 C 785 240, 785 160, 820 160" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g transform="rotate(-3 670 78)"><rect x="600" y="63" width="140" height="30" rx="6" fill="#ffffff" stroke="#afb8c1" stroke-dasharray="3 3"/><text x="670" y="83" text-anchor="middle" textLength="59" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#59636e">cust_id</text></g>
+<g transform="rotate(2 670 132)"><rect x="600" y="117" width="140" height="30" rx="6" fill="#ffffff" stroke="#afb8c1" stroke-dasharray="3 3"/><text x="670" y="137" text-anchor="middle" textLength="84" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#59636e">CustomerID</text></g>
+<g transform="rotate(-1.5 670 186)"><rect x="600" y="171" width="140" height="30" rx="6" fill="#ffffff" stroke="#afb8c1" stroke-dasharray="3 3"/><text x="670" y="191" text-anchor="middle" textLength="101" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#59636e">id_pelanggan</text></g>
+<g transform="rotate(2.5 670 240)"><rect x="600" y="225" width="140" height="30" rx="6" fill="#ffffff" stroke="#afb8c1" stroke-dasharray="3 3"/><text x="670" y="245" text-anchor="middle" textLength="101" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#59636e">customer no.</text></g>
+<text x="670" y="44" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">same field, four names</text>
+<line x1="820" y1="160" x2="946" y2="160" stroke="#0f766e" stroke-width="2.5"/>
+<circle cx="834" cy="160" r="6" fill="#f6f8fa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="834" y="190" text-anchor="middle" textLength="46" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">staging</text>
+<circle cx="890" cy="160" r="6" fill="#f6f8fa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="890" y="190" text-anchor="middle" textLength="20" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">int</text>
+<circle cx="946" cy="160" r="6" fill="#f6f8fa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="946" y="190" text-anchor="middle" textLength="33" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">marts</text>
+<path d="M962 160 H988 M980 153 L989 160 L980 167" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1004" y="138" width="156" height="44" rx="8" fill="#0f766e"/>
+<text x="1082" y="165" text-anchor="middle" textLength="112" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ffffff">customer_id</text>
 <text x="1082" y="126" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">one definition</text>
 </svg>
