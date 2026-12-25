@@ -41,9 +41,9 @@ raw sources  ──►  staging  ──►  intermediate  ──►  marts  ─�
         <li>Standardized metrics that branch PICs had each calculated with their own formulas.</li>
         <li>Set store follow-up priorities using all metrics in one view and uncovered data errors that had previously gone undetected.</li>
       </ul>
-      <p><b>Project: <a href="https://github.com/darren7753/ASUS-Nationwide-Retail-Pipeline">ASUS Nationwide Retail Pipeline</a></b><br>
+      <p><b>Project: <a href="https://github.com/darren7753/ASUS-Nationwide-Retail-Analytics">ASUS Nationwide Retail Analytics</a></b><br>
       The first nationwide retail data at ASUS Indonesia: a Dataiku pipeline that turns messy weekly Excel reports into one dashboard. A week of manual work now takes minutes.</p>
-      <p><a href="https://github.com/darren7753/ASUS-Nationwide-Retail-Pipeline"><img src="assets/projects/asus-nationwide-retail-pipeline.webp?v=fdd48dc4" width="420" alt="Messy Excel reports on the left, and the nationwide dashboard they become on the right"></a><br>
+      <p><a href="https://github.com/darren7753/ASUS-Nationwide-Retail-Analytics"><img src="assets/projects/asus-nationwide-retail-pipeline.webp?v=fdd48dc4" width="420" alt="Messy Excel reports on the left, and the nationwide dashboard they become on the right"></a><br>
       <i>Public version with invented data. The original is in a private repo.</i></p>
     </td>
   </tr>
